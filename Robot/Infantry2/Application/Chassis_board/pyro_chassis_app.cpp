@@ -57,7 +57,7 @@ void chassis_deps_init() {
     }
 
     chassis_deps_ptr->pid.yaw_follow_pid =
-        new pid_t(20.0f, 0.01f, 0.05f, 1.0f, 15.0f);
+        new pid_t(40.0f, 0.01f, 0.05f, 1.0f, 15.0f);
 }
 
 // 底盘板 <- 云台板: 读遥控指令快照, 心跳判定 -> 最大速度缩放 -> 斜坡限幅 -> 写 cmd
